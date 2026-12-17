@@ -10,7 +10,7 @@ async function loadHTML(id, file) {
     document.getElementById(id).innerHTML = data; 
 } 
 
-async function cargarAnimacion() {
+async function CargarAnimación() {
     return new Promise(function (resolve) {
         const imagen = new Image();
         imagen.src = "/Encriptador-de-texto/IMG/Carga.png";
@@ -32,12 +32,12 @@ async function cargarPagina() {
 
     await loadHTML("loading", "/Encriptador-de-texto/Estructura/carga.html");
 
-    await cargarAnimacion();
+    await CargarAnimación();
 
-    const imagenes = document.images;
+    const imágenes = document.images;
 
     await Promise.all(
-        Array.from(imagenes).map(function (imagen) {
+        Array.from(imágenes).map(function (imagen) {
 
             if (imagen.complete) { return Promise.resolve(); }
 
